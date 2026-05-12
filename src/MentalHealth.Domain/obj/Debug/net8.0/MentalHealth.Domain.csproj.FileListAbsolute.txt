@@ -1,0 +1,11 @@
+C:\Users\DELL\mentalhealth\src\MentalHealth.Domain\bin\Debug\net8.0\MentalHealth.Domain.deps.json
+C:\Users\DELL\mentalhealth\src\MentalHealth.Domain\bin\Debug\net8.0\MentalHealth.Domain.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Domain\bin\Debug\net8.0\MentalHealth.Domain.pdb
+C:\Users\DELL\mentalhealth\src\MentalHealth.Domain\obj\Debug\net8.0\MentalHealth.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\mentalhealth\src\MentalHealth.Domain\obj\Debug\net8.0\MentalHealth.Domain.AssemblyInfoInputs.cache
+C:\Users\DELL\mentalhealth\src\MentalHealth.Domain\obj\Debug\net8.0\MentalHealth.Domain.AssemblyInfo.cs
+C:\Users\DELL\mentalhealth\src\MentalHealth.Domain\obj\Debug\net8.0\MentalHealth.Domain.csproj.CoreCompileInputs.cache
+C:\Users\DELL\mentalhealth\src\MentalHealth.Domain\obj\Debug\net8.0\MentalHealth.Domain.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Domain\obj\Debug\net8.0\refint\MentalHealth.Domain.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Domain\obj\Debug\net8.0\MentalHealth.Domain.pdb
+C:\Users\DELL\mentalhealth\src\MentalHealth.Domain\obj\Debug\net8.0\ref\MentalHealth.Domain.dll

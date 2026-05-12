@@ -1,0 +1,15 @@
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\bin\Debug\net8.0\MentalHealth.Application.deps.json
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\bin\Debug\net8.0\MentalHealth.Application.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\bin\Debug\net8.0\MentalHealth.Application.pdb
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\bin\Debug\net8.0\MentalHealth.Domain.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\bin\Debug\net8.0\MentalHealth.Domain.pdb
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\obj\Debug\net8.0\MentalHealth.Application.csproj.AssemblyReference.cache
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\obj\Debug\net8.0\MentalHealth.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\obj\Debug\net8.0\MentalHealth.Application.AssemblyInfoInputs.cache
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\obj\Debug\net8.0\MentalHealth.Application.AssemblyInfo.cs
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\obj\Debug\net8.0\MentalHealth.Application.csproj.CoreCompileInputs.cache
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\obj\Debug\net8.0\MentalHe.AEBF5B31.Up2Date
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\obj\Debug\net8.0\MentalHealth.Application.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\obj\Debug\net8.0\refint\MentalHealth.Application.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\obj\Debug\net8.0\MentalHealth.Application.pdb
+C:\Users\DELL\mentalhealth\src\MentalHealth.Application\obj\Debug\net8.0\ref\MentalHealth.Application.dll

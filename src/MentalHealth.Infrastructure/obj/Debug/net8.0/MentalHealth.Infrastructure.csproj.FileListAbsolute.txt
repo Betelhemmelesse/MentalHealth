@@ -1,0 +1,17 @@
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\bin\Debug\net8.0\MentalHealth.Infrastructure.deps.json
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\bin\Debug\net8.0\MentalHealth.Infrastructure.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\bin\Debug\net8.0\MentalHealth.Infrastructure.pdb
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\bin\Debug\net8.0\MentalHealth.Application.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\bin\Debug\net8.0\MentalHealth.Domain.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\bin\Debug\net8.0\MentalHealth.Application.pdb
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\bin\Debug\net8.0\MentalHealth.Domain.pdb
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\obj\Debug\net8.0\MentalHealth.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\obj\Debug\net8.0\MentalHealth.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\obj\Debug\net8.0\MentalHealth.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\obj\Debug\net8.0\MentalHealth.Infrastructure.AssemblyInfo.cs
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\obj\Debug\net8.0\MentalHealth.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\obj\Debug\net8.0\MentalHe.CEB28C74.Up2Date
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\obj\Debug\net8.0\MentalHealth.Infrastructure.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\obj\Debug\net8.0\refint\MentalHealth.Infrastructure.dll
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\obj\Debug\net8.0\MentalHealth.Infrastructure.pdb
+C:\Users\DELL\mentalhealth\src\MentalHealth.Infrastructure\obj\Debug\net8.0\ref\MentalHealth.Infrastructure.dll
